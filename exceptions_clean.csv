@@ -1,0 +1,6 @@
+exception_id,terminal,event_type,carrier_code,event_ts,terminal_confidence,carrier_confidence,event_ts_iso,ts_tz_source,data_quality_flag
+CPX-88213,Terminal 3,missed_pickup,SWFT,2026-08-14 09:12:00,high,high,2026-08-14T09:12:00Z,assumed_utc,flag:tz_assumed_utc
+CPX-88214,Terminal 3,doc_mismatch,SWFT,08/14/2026 09:45,high,high,2026-08-14T09:45:00Z,assumed_utc,flag:tz_assumed_utc
+CPX-88215,Terminal 3,missed_pickup,SWFT,2026-08-14T10:03:00Z,inferred,high,2026-08-14T10:03:00Z,explicit_utc,flag:terminal_inferred
+CPX-88216,Terminal 3,doc_mismatch,,2026-08-14 11:47:00,high,missing,2026-08-14T11:47:00Z,assumed_utc,flag:missing_carrier_code;flag:tz_assumed_utc
+CPX-88217,Terminal 3,carrier_substitution,RLCX,08/15/2026 08:02,high,high,2026-08-15T08:02:00Z,assumed_utc,flag:tz_assumed_utc
